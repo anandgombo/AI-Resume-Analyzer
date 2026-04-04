@@ -1,0 +1,42 @@
+# Django Framework
+Django==4.2.7
+django-environ==0.11.2
+
+# FastAPI Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# HTTP Requests
+requests==2.31.0
+
+# PDF Processing
+pdfminer.six==20221105
+
+# DOCX Processing
+python-docx==1.1.0
+
+# Database (PostgreSQL - optional)
+psycopg2-binary==2.9.9
+
+# Development Tools
+python-dotenv==1.0.0
+
+# Data Processing
+typing-extensions==4.8.0
+
+# ASGI Server
+gunicorn==21.2.0
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+pytest-cov==4.1.0
+
+# Code Quality
+black==23.11.0
+flake8==6.1.0
+isort==5.12.0
+
+# Security
+django-cors-headers==4.3.1
