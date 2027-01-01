@@ -1,5 +1,12 @@
 # AI Resume Analyzer
 
+**Live demo:** [resume-analyzer-x8wz.onrender.com](https://resume-analyzer-x8wz.onrender.com)
+
+**API docs:** [resume-analyzer-api-4bbu.onrender.com/docs](https://resume-analyzer-api-4bbu.onrender.com/docs)
+
+> Hosted on Render's free plan — the first load after a period of inactivity can take 30–60 seconds to wake up.
+
+
 A resume screening tool built with a **Django web app** and a **FastAPI analysis microservice**.
 
 Upload a PDF or DOCX resume, and the app extracts the text, detects technical and soft skills from a curated skill database, and calculates a weighted **0–100 score**. Results are stored in the Django database and shown on a dashboard where you can re-analyze failures or delete resumes.
